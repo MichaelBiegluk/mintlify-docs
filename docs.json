@@ -135,5 +135,17 @@
         ]
       }
     }
+  },
+  "contextual": {
+    "options": [
+      "chatgpt",
+      "claude",
+      "aistudio",
+      "mcp",
+      "view",
+      "download-spec",
+      "grok"
+    ],
+    "display": "header"
   }
 }
