@@ -112,5 +112,12 @@
       "family": "Ubuntu",
       "weight": 600
     }
+  },
+  "background": {
+    "image": {
+      "light": "/favicon.svg",
+      "dark": "/images/hero-dark.png"
+    },
+    "decoration": "gradient"
   }
 }
