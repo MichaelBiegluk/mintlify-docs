@@ -147,5 +147,10 @@
       "grok"
     ],
     "display": "header"
+  },
+  "integrations": {
+    "telemetry": {
+      "enabled": true
+    }
   }
 }
