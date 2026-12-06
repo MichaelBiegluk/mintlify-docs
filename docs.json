@@ -119,5 +119,21 @@
       "dark": "/images/hero-dark.png"
     },
     "decoration": "gradient"
+  },
+  "metadata": {
+    "timestamp": true
+  },
+  "styling": {
+    "codeblocks": {
+      "theme": {
+        "light": "github-dark-high-contrast",
+        "dark": "dark-plus"
+      },
+      "languages": {
+        "custom": [
+          "languages/custom.tmLanguage.json"
+        ]
+      }
+    }
   }
 }
