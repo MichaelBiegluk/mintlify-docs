@@ -102,5 +102,15 @@
       "linkedin": "https://linkedin.com/company/mintlify"
     }
   },
-  "description": "Overview of the project. Used for SEO and AEO."
+  "description": "Overview of the project. Used for SEO and AEO.",
+  "fonts": {
+    "heading": {
+      "family": "Ubuntu",
+      "weight": 600
+    },
+    "body": {
+      "family": "Ubuntu",
+      "weight": 600
+    }
+  }
 }
